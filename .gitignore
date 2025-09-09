@@ -1,0 +1,30 @@
+node_modules/
+dist/
+*.tmp
+nohup.out
+
+.DS_Store
+*.local
+.cache
+.temp
+package-lock.json
+pnpm-lock.yaml
+.VSCodeCounter
+
+# local env files
+.env.local
+.env.*.local
+
+logs
+*.log
+npm-debug.log*
+
+# Editor directories and files
+.idea
+# .vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.history
